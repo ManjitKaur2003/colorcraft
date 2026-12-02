@@ -1,0 +1,12 @@
+# Dependencies & build output
+node_modules/
+.next/
+out/
+
+# Environment & OS files
+.env*.local
+.DS_Store
+*.log
+
+# Old nested starter folder (remove this line if you delete the inner colorcraft/ folder)
+colorcraft/
